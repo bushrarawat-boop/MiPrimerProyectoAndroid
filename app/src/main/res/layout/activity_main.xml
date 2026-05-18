@@ -14,7 +14,7 @@
         android:layout_height="wrap_content"
         android:text="@string/welcome"
         android:textColor="@android:color/white"
-        android:textSize="36sp"
+        android:textSize="42sp"
         android:textStyle="bold"
         app:layout_constraintBottom_toTopOf="@+id/btnEnter"
         app:layout_constraintEnd_toEndOf="parent"
